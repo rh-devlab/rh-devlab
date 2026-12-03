@@ -49,13 +49,14 @@ Hi, I'm **Rana** (`rh-devlab`) — a passionate developer and builder focused on
 ### 🌐 Connect With Me
 
 <div align="left">
-  <a href="https://github.com" target="_blank">
+  <a href="https://github.com/rh-devlab" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://youtube.com" target="_blank">
+  <a href="https://youtube.com/@rana.dev.h" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://instagram.com" target="_blank">
+  <a href="https://www.instagram.com/rh.devlab" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </div>
+
