@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rh-devlab/rh-devlab/main/assets/banner-v2.svg?v=1" width="100%" alt="Rana Halder — Systems & Full-Stack Architect" />
+  <img src="https://raw.githubusercontent.com/rh-devlab/rh-devlab/main/assets/banner-v2.svg?v=1" width="100%" alt="Rana Halder — Student & Independent Developer" />
 </div>
 
 <br />
@@ -25,9 +25,10 @@
 
 ### Overview
 
-Independent developer engineering self-contained software ecosystems, low-level systems, and scalable web architectures from scratch. Focused on deep technical mastery—from computer architecture and Linux internals to zero-dependency web engines.
+Student and independent developer on a relentless mission to master software engineering from the ground up. Currently building real-world, self-contained projects while actively studying everything from low-level systems architecture to modern full-stack development.
 
-- **Focus:** Systems Architecture, Low-Level Engineering & Full-Stack Ecosystems
+- **Status:** Student & Independent Builder *(Learning in Public)*
+- **Mission:** Mastering systems programming, full-stack web, mobile, and decentralized architectures—one technology at a time
 - **Environment:** Linux · Neovim / VS Code · Git
 - **Core Principle:** *"Use AI as a junior assistant, never as a master."*
 
@@ -46,24 +47,40 @@ Independent developer engineering self-contained software ecosystems, low-level 
 
 <img src="./assets/divider.svg" width="100%" />
 
-### Technical Arsenal
+### Learning Roadmap & Target Stack
 
-**Systems & Low-Level**
+> *Transparency note: I am a student—I have not mastered all of these yet. This is my committed engineering roadmap, and I am actively learning and building until every single one of these technologies is mastered.*
+
+**Systems, Low-Level & Backend**
 <p>
   <img src="https://img.shields.io/badge/C-09090B?style=for-the-badge&logo=c&logoColor=FAFAFA" alt="C" />
-  <img src="https://img.shields.io/badge/Assembly-09090B?style=for-the-badge&logo=assemblyscript&logoColor=FAFAFA" alt="Assembly" />
+  <img src="https://img.shields.io/badge/x86%20Assembly-09090B?style=for-the-badge&logo=assemblyscript&logoColor=FAFAFA" alt="x86 Assembly" />
   <img src="https://img.shields.io/badge/Rust-09090B?style=for-the-badge&logo=rust&logoColor=FAFAFA" alt="Rust" />
-  <img src="https://img.shields.io/badge/Linux-09090B?style=for-the-badge&logo=linux&logoColor=FAFAFA" alt="Linux" />
+  <img src="https://img.shields.io/badge/Go-09090B?style=for-the-badge&logo=go&logoColor=FAFAFA" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-09090B?style=for-the-badge&logo=python&logoColor=FAFAFA" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-09090B?style=for-the-badge&logo=openjdk&logoColor=FAFAFA" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL%20%28Advanced%29-09090B?style=for-the-badge&logo=postgresql&logoColor=FAFAFA" alt="SQL (Advanced)" />
 </p>
 
-**Web & Application Engineering**
+**Frontend & Full-Stack Web**
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-09090B?style=for-the-badge&logo=typescript&logoColor=FAFAFA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-09090B?style=for-the-badge&logo=javascript&logoColor=FAFAFA" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-09090B?style=for-the-badge&logo=react&logoColor=FAFAFA" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-09090B?style=for-the-badge&logo=html5&logoColor=FAFAFA" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-09090B?style=for-the-badge&logo=css3&logoColor=FAFAFA" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-09090B?style=for-the-badge&logo=python&logoColor=FAFAFA" alt="Python" />
+  <img src="https://img.shields.io/badge/CSS3-09090B?style=for-the-badge&logo=css&logoColor=FAFAFA" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SCSS-09090B?style=for-the-badge&logo=sass&logoColor=FAFAFA" alt="SCSS" />
+  <img src="https://img.shields.io/badge/JavaScript-09090B?style=for-the-badge&logo=javascript&logoColor=FAFAFA" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-09090B?style=for-the-badge&logo=typescript&logoColor=FAFAFA" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React.js-09090B?style=for-the-badge&logo=react&logoColor=FAFAFA" alt="React.js" />
+  <img src="https://img.shields.io/badge/Next.js-09090B?style=for-the-badge&logo=nextdotjs&logoColor=FAFAFA" alt="Next.js" />
+</p>
+
+**Mobile, Web3 & Structured Data Formats**
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-09090B?style=for-the-badge&logo=kotlin&logoColor=FAFAFA" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-09090B?style=for-the-badge&logo=swift&logoColor=FAFAFA" alt="Swift" />
+  <img src="https://img.shields.io/badge/Solidity-09090B?style=for-the-badge&logo=solidity&logoColor=FAFAFA" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Markdown-09090B?style=for-the-badge&logo=markdown&logoColor=FAFAFA" alt="Markdown" />
+  <img src="https://img.shields.io/badge/JSON-09090B?style=for-the-badge&logo=json&logoColor=FAFAFA" alt="JSON" />
+  <img src="https://img.shields.io/badge/YAML-09090B?style=for-the-badge&logo=yaml&logoColor=FAFAFA" alt="YAML" />
 </p>
 
 <br />
@@ -86,5 +103,5 @@ Independent developer engineering self-contained software ecosystems, low-level 
 <br />
 
 <div align="center">
-  <sub>Engineered with precision · Built to last</sub>
+  <sub>Engineered with precision · Always learning, built to last</sub>
 </div>
