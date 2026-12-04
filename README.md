@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Rana Halder — Systems & Full-Stack Architect" />
+  <img src="https://raw.githubusercontent.com/rh-devlab/rh-devlab/main/assets/banner-v2.svg?v=1" width="100%" alt="Rana Halder — Systems & Full-Stack Architect" />
 </div>
 
 <br />
