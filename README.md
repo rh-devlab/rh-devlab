@@ -103,5 +103,5 @@ Student and independent developer on a relentless mission to master software eng
 <br />
 
 <div align="center">
-  <sub>Engineered with precision · Always learning, built to last</sub>
+  <sub>Engineered  with  precision  ·  Always  learning,  built  to  last</sub>
 </div>
