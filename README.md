@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Instagram-rh.devlab-09090B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:rh22042010@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rh22042010@gmail.com-09090B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-rh.devlab@atomicmail.io-09090B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
